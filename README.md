@@ -1,4 +1,4 @@
-![Lunar contour map crossed by a magenta rover route](./assets/lunar-route.svg)
+![Developer workspace with a lunar rover route, network map, telemetry charts and an eight-ball](./assets/developer-cover.jpg)
 
 # Ahmet Karakoyun
 
