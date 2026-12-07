@@ -1,5 +1,3 @@
-![Developer workspace with a lunar rover route, network map, telemetry charts and an eight-ball](./assets/developer-cover.jpg)
-
 # Ahmet Karakoyun
 
 I build software that makes real-world data actionable, from planning rover routes on the Moon to mapping emergency requests and detecting faults on the power grid. I study software engineering at Çankaya University in Ankara and co-founded [Feza-Co](https://github.com/feza-co).
